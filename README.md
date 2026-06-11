@@ -105,6 +105,9 @@ Cada gasto pode ser classificado em uma categoria com ícone:
 
 ## 📁 Estrutura do Projeto
 
+## 📁 Estrutura do Projeto
+
+```
 CadernetaDeGastos/
 ├── src/
 │   ├── screens/
@@ -128,6 +131,7 @@ CadernetaDeGastos/
 ├── app.json                      # Configuração do Expo
 ├── babel.config.js               # Configuração do Babel
 └── tsconfig.json                 # Configuração do TypeScript
+```
 ---
 
 ## ▶️ Como Executar
