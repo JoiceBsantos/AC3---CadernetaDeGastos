@@ -128,7 +128,6 @@ CadernetaDeGastos/
 ├── app.json                      # Configuração do Expo
 ├── babel.config.js               # Configuração do Babel
 └── tsconfig.json                 # Configuração do TypeScript
-
 ---
 
 ## ▶️ Como Executar
